@@ -1,4 +1,4 @@
-# 🌍 Project Name
+# 🌳 StrongRoots
 ### Mentorship • Learning • Community
 
 ---
